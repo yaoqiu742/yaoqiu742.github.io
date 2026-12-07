@@ -6,15 +6,15 @@
   
   <title>CTFHub 信息泄露：目录遍历 | 安全笔记</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="题目信息 平台：CTFHub 分类：Web → 信息泄露 知识点：目录遍历  分析题目网站开启了目录列表功能，可以直接看到目录和文件。因此不需要 SQL 注入或路径穿越，只需逐层检查目录，寻找保存 Flag 的文件。 解题过程 启动靶机并访问题目地址。 在首页发现可点击的目录。 逐层进入子目录，检查其中的文本文件。 在 &#x2F;flag.txt 中找到 Flag。  Flagctfhub{d1dedf7">
+  <meta name="description" content="题目信息 平台：CTFHub 分类：Web → 信息泄露 知识点：目录遍历  分析题目网站开启了目录列表功能，可以直接看到目录和文件。因此不需要 SQL 注入或路径穿越，只需逐层检查目录，寻找保存 Flag 的文件。 解题过程 启动靶机并访问题目地址。 在首页发现可点击的目录。 逐层进入子目录，检查其中的文本文件。 在 http:&#x2F;&#x2F;challenge-9441c837d41cb8ba.sandb">
 <meta property="og:type" content="article">
 <meta property="og:title" content="CTFHub 信息泄露：目录遍历">
 <meta property="og:url" content="https://yaoqiu742.github.io/2026/12/07/ctfhub-directory-traversal/index.html">
 <meta property="og:site_name" content="安全笔记">
-<meta property="og:description" content="题目信息 平台：CTFHub 分类：Web → 信息泄露 知识点：目录遍历  分析题目网站开启了目录列表功能，可以直接看到目录和文件。因此不需要 SQL 注入或路径穿越，只需逐层检查目录，寻找保存 Flag 的文件。 解题过程 启动靶机并访问题目地址。 在首页发现可点击的目录。 逐层进入子目录，检查其中的文本文件。 在 &#x2F;flag.txt 中找到 Flag。  Flagctfhub{d1dedf7">
+<meta property="og:description" content="题目信息 平台：CTFHub 分类：Web → 信息泄露 知识点：目录遍历  分析题目网站开启了目录列表功能，可以直接看到目录和文件。因此不需要 SQL 注入或路径穿越，只需逐层检查目录，寻找保存 Flag 的文件。 解题过程 启动靶机并访问题目地址。 在首页发现可点击的目录。 逐层进入子目录，检查其中的文本文件。 在 http:&#x2F;&#x2F;challenge-9441c837d41cb8ba.sandb">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-12-07T10:15:00.000Z">
-<meta property="article:modified_time" content="2026-12-07T10:31:26.863Z">
+<meta property="article:modified_time" content="2026-12-07T11:38:15.290Z">
 <meta property="article:author" content="耀湫">
 <meta property="article:tag" content="CTFHub">
 <meta property="article:tag" content="Web">
@@ -112,7 +112,7 @@
 <li>启动靶机并访问题目地址。</li>
 <li>在首页发现可点击的目录。</li>
 <li>逐层进入子目录，检查其中的文本文件。</li>
-<li>在 <code>/flag.txt</code> 中找到 Flag。</li>
+<li>在 <code>http://challenge-9441c837d41cb8ba.sandbox.ctfhub.com:10800/flag_in_here/2/3/</code> 中找到 Flag。</li>
 </ol>
 <h2 id="Flag"><a href="#Flag" class="headerlink" title="Flag"></a>Flag</h2><p><code>ctfhub{d1dedf73db443098bbdeb3f0}</code></p>
 <h2 id="收获与踩坑"><a href="#收获与踩坑" class="headerlink" title="收获与踩坑"></a>收获与踩坑</h2><ul>
@@ -124,7 +124,7 @@
       
     </div>
     <footer class="article-footer">
-      <a data-url="https://yaoqiu742.github.io/2026/12/07/ctfhub-directory-traversal/" data-id="cuidQ7k7NI9X57HaEv8GGlxgV" data-title="CTFHub 信息泄露：目录遍历" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      <a data-url="https://yaoqiu742.github.io/2026/12/07/ctfhub-directory-traversal/" data-id="cuidsm0toyCzmzkHfK63dtuWl" data-title="CTFHub 信息泄露：目录遍历" class="article-share-link"><span class="fa fa-share">分享</span></a>
       
       
       
