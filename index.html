@@ -73,6 +73,68 @@
       <div class="outer">
         <section id="main">
   
+    <article id="post-ctfhub-directory-traversal" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/2026/12/07/ctfhub-directory-traversal/" class="article-date">
+  <time class="dt-published" datetime="2026-12-07T10:15:00.000Z" itemprop="datePublished">2026-12-07</time>
+</a>
+    
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/CTF-Writeup/">CTF Writeup</a>
+  </div>
+
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 itemprop="name">
+      <a class="p-name article-title" href="/2026/12/07/ctfhub-directory-traversal/">CTFHub 信息泄露：目录遍历</a>
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <h2 id="题目信息"><a href="#题目信息" class="headerlink" title="题目信息"></a>题目信息</h2><ul>
+<li>平台：CTFHub</li>
+<li>分类：Web → 信息泄露</li>
+<li>知识点：目录遍历</li>
+</ul>
+<h2 id="分析"><a href="#分析" class="headerlink" title="分析"></a>分析</h2><p>题目网站开启了目录列表功能，可以直接看到目录和文件。因此不需要 SQL 注入或路径穿越，只需逐层检查目录，寻找保存 Flag 的文件。</p>
+<h2 id="解题过程"><a href="#解题过程" class="headerlink" title="解题过程"></a>解题过程</h2><ol>
+<li>启动靶机并访问题目地址。</li>
+<li>在首页发现可点击的目录。</li>
+<li>逐层进入子目录，检查其中的文本文件。</li>
+<li>在 <code>/flag.txt</code> 中找到 Flag。</li>
+</ol>
+<h2 id="Flag"><a href="#Flag" class="headerlink" title="Flag"></a>Flag</h2><p><code>ctfhub{d1dedf73db443098bbdeb3f0}</code></p>
+<h2 id="收获与踩坑"><a href="#收获与踩坑" class="headerlink" title="收获与踩坑"></a>收获与踩坑</h2><ul>
+<li>目录遍历顾名思义，Flag 就存在于目录之中，只需逐层寻找。</li>
+<li>刚开始没有反应过来是什么意思，直到看到 <code>flag in here</code>。</li>
+<li>当目录过多时，可以使用 Python 脚本递归查找。</li>
+</ul>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://yaoqiu742.github.io/2026/12/07/ctfhub-directory-traversal/" data-id="cuidQ7k7NI9X57HaEv8GGlxgV" data-title="CTFHub 信息泄露：目录遍历" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/CTFHub/" rel="tag">CTFHub</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Web/" rel="tag">Web</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2/" rel="tag">信息泄露</a></li></ul>
+
+    </footer>
+  </div>
+  
+</article>
+
+
+
+  
     <article id="post-hello-world" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
   <div class="article-meta">
     <a href="/2026/12/05/hello-world/" class="article-date">
@@ -131,12 +193,33 @@
           <aside id="sidebar">
   
     
+  <div class="widget-wrap">
+    <h3 class="widget-title">分类</h3>
+    <div class="widget">
+      <ul class="category-list"><li class="category-list-item"><a class="category-list-link" href="/categories/CTF-Writeup/">CTF Writeup</a></li></ul>
+    </div>
+  </div>
+
 
   
     
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/CTFHub/" rel="tag">CTFHub</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/Web/" rel="tag">Web</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2/" rel="tag">信息泄露</a></li></ul>
+    </div>
+  </div>
+
 
   
     
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签云</h3>
+    <div class="widget tagcloud">
+      <a href="/tags/CTFHub/" style="font-size: 10px;">CTFHub</a> <a href="/tags/Web/" style="font-size: 10px;">Web</a> <a href="/tags/%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2/" style="font-size: 10px;">信息泄露</a>
+    </div>
+  </div>
+
   
     
   <div class="widget-wrap">
@@ -153,6 +236,10 @@
     <h3 class="widget-title">最新文章</h3>
     <div class="widget">
       <ul>
+        
+          <li>
+            <a href="/2026/12/07/ctfhub-directory-traversal/">CTFHub 信息泄露：目录遍历</a>
+          </li>
         
           <li>
             <a href="/2026/12/05/hello-world/">Hello World</a>
